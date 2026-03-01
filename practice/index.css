@@ -1,0 +1,418 @@
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: Arial, Helvetica, sans-serif; */
+    font-family: "Josefin Sans", sans-serif;
+    /* font-family: "Cabin", sans-serif; */
+}
+
+.main{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    
+}
+
+.nav{
+    height: 100px;
+    width: 100%;
+    /* background-color: seagreen; */
+    border-bottom: solid 2px #dadada;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4vw;
+    margin-bottom: 0.8vw;
+}
+
+.nav i{
+    font-size: 2vw;
+    font-weight: 800px;
+    display: none;
+}
+
+.nav h2{
+    color: royalblue;
+}
+
+.right-nav{
+    display: flex;
+    align-items: center;
+    
+    gap: 4vw;
+}
+
+.logo{
+    font-size: 2vw;
+    font-weight: 700;
+}
+/* 
+.right-nav h4{
+    cursor: pointer;
+    font-size: 1vw;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+   
+}
+
+.right-nav h4:hover{
+    background-color: #dadada;
+    padding: 1vw 1vw;
+    /* transition: 1s ease-in-out; */
+    /* transform: scale(1.05);
+    border-radius: 5px;
+    border-style: none; */
+/* } */ 
+
+.right-nav h4{
+    cursor: pointer;
+    font-size: 1vw;
+    padding: 1vw 1vw;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.right-nav h4:hover{
+    background-color: #dadada;
+    transform: scale(1.05);
+}
+
+.right-nav button{
+    font-size: 1vw;
+    font-weight: 700;
+    padding: 1vw 2vw;
+    border-style: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #FE7A6E;
+    color: white;
+     transition: background-color 0.3s ease;
+}
+
+.right-nav button:hover{
+    
+    background-color: #d15f54;
+}
+
+.contents{
+    height: calc(100% - 100px);
+    width: 100%;
+    /* background-color: skyblue; */
+    display: flex;
+    position: relative;
+}
+
+.left{
+    height: 100%;
+    width: 55%;
+    /* background-color: royalblue; */
+    padding: 5vw 4vw;
+}
+
+.left h1{
+    font-size: 4vw;
+    line-height: 4vw;
+}
+
+.left h1 span{
+    color:royalblue;
+}
+
+.left p{
+    font-size: 1.3vw;
+    color: gray;
+    width: 80%;
+    margin-top: 2vw;
+    margin-bottom: 3vw;
+}
+
+.left button{
+    font-size: 1.5vw;
+    font-weight: 700;
+    padding: 1vw 2vw;
+    border-style: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: royalblue;
+    color: white;
+}
+
+.left button:hover{
+    transition: 1s ease;
+    background-color: rgb(40, 74, 177);
+}
+
+.right{
+    height: 100%;
+    width: 45%;
+    /* background-color: crimson; */
+}
+
+.right img{
+    height: 100%;
+    width: 100%;
+}
+
+.left-features{
+    height: 100%;
+    width: 4%;
+    background-color: #dadada;
+    border-style: none;
+    border-radius: 25px;
+    margin-left: 0.5vw;
+    padding: 1vw 1vw;
+    
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+
+
+.left-features i{
+    /* font-size: 2vw; */
+    display: flex;
+}
+
+.sidebar-logo h2{
+    background-color: #bfbfbf;
+    color: royalblue;
+    border-radius: 35px;
+    padding: 0.8vw 0.8vw 0.6vw 0.8vw;
+    font-size: 2.2vw;
+    cursor: pointer;
+     transition: background-color 0.3s ease;
+}
+
+.sidebar-logo h2:hover{
+    background-color: #8f8f8f;
+    
+}
+
+.sidebar-icons{
+    gap: 1.5vw;
+    display: flex;
+    flex-direction: column;
+    background-color: #bfbfbf;
+     border-radius: 35px;
+    padding: 0.8vw 0.5vw 0.6vw 0.5vw;
+
+}
+
+.sidebar-icons i{
+    font-size: 1.7vw;
+    
+}
+
+.sidebar-help{
+    gap: 1.5vw;
+    display: flex;
+    flex-direction: column;
+    padding: 0.8vw 0.5vw 0.6vw 0.5vw;
+}
+
+.sidebar-help i{
+    font-size: 1.7vw;
+}
+
+.helpIcon{
+    background-color:rgb(69, 203, 127);
+     padding: 0.8vw 0.8vw 0.6vw 0.8vw;
+     border-radius: 50px;
+     cursor: pointer;
+}
+.helpIcon:hover{
+    background-color: rgb(56, 165, 103);
+}
+
+.logIcon{
+    background-color:rgb(254, 68, 48);
+     padding: 0.8vw 0.8vw 0.6vw 0.8vw;
+     border-radius: 50px;
+    cursor: pointer;
+}
+
+.logIcon:hover{
+    background-color: rgb(197, 54, 38);
+}
+
+.footer{
+    width: 100%;
+    margin-top: 0.7vw;
+    border-top: 2px solid #dadada;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.footer-up{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #dadada;
+    align-items: center;
+    padding: 1vw 2vw;
+}
+
+.footer-up h1{
+    color: royalblue;
+}
+
+.footer-up h4{
+    cursor: pointer;
+}
+
+.info-footer{
+    display: flex;
+    flex-direction: row;
+    gap: 2.5vw;
+}
+
+.icons-footer{
+    display: flex;
+    flex-direction: row;
+    gap: 1.5vw;
+    font-size: 1.3vw;
+}
+
+.cpywright{
+    width: 100%;
+    height: 7%;
+    padding: 1.2vw 1.5vw;
+    background-color: rgb(70, 70, 70);
+    color: rgb(191, 188, 188);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cpywright h3{
+    font-weight: 500;
+}
+
+
+
+
+
+
+
+@media (max-width:750px){
+    .nav{
+      
+        padding: 0 5vw;
+        height: 80px;
+    }
+
+    .logo{
+        font-size: 7vw;
+    }
+
+    .right-nav h4{
+        display: none;
+    }
+
+    .right-nav i{
+        display: initial;
+        font-size: 7vw;
+    }
+
+    .right-nav button{
+        display: none;
+    }
+
+    .contents{
+        height: calc(100% - 80px);
+        flex-direction: column;
+    }
+
+    .left{
+        width: 100%;
+        height: 45%;
+        background-image:url(codingback.jpg);
+        padding: 4vw 5vw;
+    }
+
+    .left h1{
+        font-size: 10vw;
+        line-height: 11vw;
+    }
+
+    .left p{
+        font-size: 4vw;
+        width: 100%;
+        margin-top: 4vw;
+        margin-bottom: 7vw;
+    }
+
+    .left button{
+        font-size: 5vw;
+        border-radius: 3px;
+        padding: 3vw 6vw;
+    }
+
+    .right{
+        /* display: none; */
+        width: 100%;
+        height: 50%;
+    }
+
+   .footer{
+    /* height: 30%; */
+    width: 100%;
+   }
+
+   .footer-up{
+    height: 30%;
+    width: 100%;
+    padding: 1vw 2vw;
+   }
+
+   .footer-up h1{
+    font-size: 6vw;
+
+   }
+
+   .info-footer h4{
+    font-size: 3vw;
+   }
+
+   .cpywright h3{
+    font-size: 4vw;
+
+   }
+
+   .cpywright{
+    background-color: rgb(70, 70, 70);
+    width: 100vw;
+   }
+
+   .icons-footer i{
+    font-size: 3vw;
+   }
+
+    .left-features{
+        display: none;
+    }
+
+    /* .contents{
+        flex-direction: column;
+    } */
+    
+  
+
+}
+
+
+
